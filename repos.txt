@@ -1,0 +1,6 @@
+https://github.com/akinomyoga/ble.sh.git
+https://github.com/ciel-lang/CIEL
+git@github.com:NPACore/fw-mrrcqa
+git@github.com:lncd/lncdtools
+git@github.com:npacore/mrqart
+git@github.com:NPACore/mrrc-hdr-qa
